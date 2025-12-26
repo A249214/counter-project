@@ -7,7 +7,7 @@ buttons[0].addEventListener("click", () => {
     countDisplay.textContent = count;
 });
 buttons[1].addEventListener("click", () => {
-    .2count = 0;
+    count = 0;
     countDisplay.textContent = count;
 });
 buttons[2].addEventListener("click", () => {
